@@ -120,6 +120,30 @@
   ],
   "projets": [
     {
+      "titre": "Inawo Suite : logiciel de gestion commerciale",
+      "resume": "Application web qui permet aux entreprises de gérer au même endroit leur facturation, leurs ventes, leurs dépenses et leur stock.",
+      "cadre": "Stage, Inawo Technologies, Cotonou, Bénin",
+      "dates": "Mars – juin 2025",
+      "equipe": "",
+      "role": "Développeuse front-end : création des interfaces en React et intégration des API fournies par l'équipe back-end, en lien avec les équipes produit et design.",
+      "fonctionnalites": "Devis, factures proforma, factures et bons d'avoir, avec export en PDF\nSuivi des dépenses : frais généraux, personnel, dépenses financières et d'investissement\nGestion du stock : magasins, entrées et sorties, inventaire, transferts",
+      "defi": "La consommation des API : il fallait gérer les temps de chargement, les erreurs et l'expiration des sessions. La solution : un client Axios central qui ajoute le jeton à chaque requête, le renouvelle automatiquement quand il expire et relance les requêtes en attente, pour que l'utilisateur ne soit pas déconnecté en pleine saisie.",
+      "technologies": "React, Redux Toolkit, React Router, Axios, Formik, Yup, Bootstrap, jsPDF, react-i18next, API REST, Git",
+      "format": "ecran",
+      "images": [
+        {
+          "src": "img/inawo.jpg",
+          "alt": ""
+        }
+      ],
+      "demo": {
+        "lien": "",
+        "comptes": [],
+        "note": "Projet interne à l'entreprise : le code n'est pas public et l'application n'est pas accessible en démo."
+      },
+      "liens": []
+    },
+    {
       "titre": "ReGeev",
       "resume": "Une plateforme de dons d’invendus alimentaires : les commerces publient leurs invendus, les associations les réservent et viennent les récupérer, et un tableau de bord public mesure l’impact contre le gaspillage.",
       "cadre": "Projet personnel",
@@ -302,30 +326,6 @@
           "url": "https://github.com/peace042005/Tickify_Api"
         }
       ]
-    },
-    {
-      "titre": "Inawo Suite : logiciel de gestion commerciale",
-      "resume": "Application web qui permet aux entreprises de gérer au même endroit leur facturation, leurs ventes, leurs dépenses et leur stock.",
-      "cadre": "Stage, Inawo Technologies, Cotonou, Bénin",
-      "dates": "Mars – juin 2025",
-      "equipe": "",
-      "role": "Développeuse front-end : création des interfaces en React et intégration des API fournies par l'équipe back-end, en lien avec les équipes produit et design.",
-      "fonctionnalites": "Devis, factures proforma, factures et bons d'avoir, avec export en PDF\nSuivi des dépenses : frais généraux, personnel, dépenses financières et d'investissement\nGestion du stock : magasins, entrées et sorties, inventaire, transferts",
-      "defi": "La consommation des API : il fallait gérer les temps de chargement, les erreurs et l'expiration des sessions. La solution : un client Axios central qui ajoute le jeton à chaque requête, le renouvelle automatiquement quand il expire et relance les requêtes en attente, pour que l'utilisateur ne soit pas déconnecté en pleine saisie.",
-      "technologies": "React, Redux Toolkit, React Router, Axios, Formik, Yup, Bootstrap, jsPDF, react-i18next, API REST, Git",
-      "format": "ecran",
-      "images": [
-        {
-          "src": "img/inawo.jpg",
-          "alt": ""
-        }
-      ],
-      "demo": {
-        "lien": "",
-        "comptes": [],
-        "note": "Projet interne à l'entreprise : le code n'est pas public et l'application n'est pas accessible en démo."
-      },
-      "liens": []
     }
   ],
   "contact": {
