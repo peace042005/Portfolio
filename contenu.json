@@ -1,7 +1,7 @@
 {
   "accueil": {
     "nom": "Marcella CHANHOUN",
-    "titre": "Analyste Informatique et Programmeuse",
+    "titre": "Développeuse web et mobile",
     "accroche": "Étudiante en BUT 3 Informatique Parcours Réalisation d'Application. ",
     "disponibilite": "",
     "disponibiliteDate": ""
@@ -37,7 +37,7 @@
         "lieu": "ENEAM-UAC, Cotonou"
       }
     ],
-    "veille": "Je me tiens informée principalement grâce à LinkedIn, où je suis des développeurs, des entreprises du numérique et des communautés. J'y découvre les nouvelles versions des outils que j'utilise et des retours d'expérience de professionnels."
+    "veille": "Je me tiens informée de l'actualité du développement grâce à plusieurs sources :\n\nLinkedIn : je suis des développeurs, des entreprises tech et des communautés pour suivre les nouvelles versions des outils et les retours d'expérience.\n\nLaravel News : je suis les nouveautés de Laravel et de PHP, le framework que j'utilise le plus.\nGrafikart (YouTube) : ses tutoriels en français m'aident à découvrir de nouvelles techniques en PHP, Symfony et JavaScript.\nDev.to : je lis des articles de développeurs sur les bonnes pratiques et les outils du moment."
   },
   "services": [
     {
@@ -92,7 +92,7 @@
         "Intégration de nouvelles fonctionnalités à l'application mobile de gestion des événements de l'entreprise",
         "Maintenance de l'application et correction de bugs"
       ],
-      "technologies": ""
+      "technologies": "Flutter, Laravel, React, Django"
     },
     {
       "periode": "Mars – juin 2025",
@@ -104,10 +104,10 @@
         "Contribution aux projets de développement web de l'entreprise",
         "Collaboration avec les équipes produit et design "
       ],
-      "technologies": ""
+      "technologies": "React, JavaScript, API REST"
     },
     {
-      "periode": "Mai – juin 2024",
+      "periode": "Avril– juin 2024",
       "poste": "Stage de développeuse web",
       "entreprise": "Fun High Tech, Abomey-Calavi",
       "missions": [
@@ -115,7 +115,7 @@
         "Intégration d'interfaces utilisateur responsives",
         "Tests, débogage et optimisation du code pour de meilleures performances "
       ],
-      "technologies": ""
+      "technologies": "PHP, Bootstrap"
     }
   ],
   "projets": [
@@ -307,20 +307,18 @@
   "contact": {
     "message": "Merci de votre visite ! Vous proposez un stage à partir de janvier 2027, ou vous avez une question sur un projet ? Écrivez-moi, je vous réponds rapidement.",
     "email": "marcellachanhoun6@gmail.com",
-    "telephone": "07 43 76 43 93",
-    "ville": "Belfort (90) · mobile en France",
     "confidentialite": "Vos informations servent uniquement à vous répondre. Elles ne sont ni conservées sur ce site ni transmises à des tiers.",
     "liens": [
       {
-        "libelle": "LinkedIn",
+        "libelle": "LinkeIn",
         "url": "https://www.linkedin.com/in/marcella-fifame-peace-gr%C3%A2ce-chanhoun-41750a35a"
       },
       {
-        "libelle": "GitHub",
+        "libelle": "Github",
         "url": "https://github.com/peace042005"
       }
     ],
     "cleFormulaire": "f0ce29cc-af45-401e-b8be-bbd382abdfc4"
   },
-  "piedDePage": ""
+  "piedDePage": "© 2026 Marcella CHANHOUN"
 }
