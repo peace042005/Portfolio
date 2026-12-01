@@ -2,7 +2,7 @@
   "accueil": {
     "nom": "Marcella CHANHOUN",
     "titre": "Développeuse web et mobile",
-    "accroche": "Étudiante en BUT 3 Informatique Parcours Réalisation d'Application. ",
+    "accroche": "Étudiante en BUT 3 Informatique, parcours Réalisation d'applications",
     "disponibilite": "",
     "disponibiliteDate": ""
   },
@@ -37,7 +37,7 @@
         "lieu": "ENEAM-UAC, Cotonou"
       }
     ],
-    "veille": "Je me tiens informée de l'actualité du développement grâce à plusieurs sources :\n\nLinkedIn : je suis des développeurs, des entreprises tech et des communautés pour suivre les nouvelles versions des outils et les retours d'expérience.\n\nLaravel News : je suis les nouveautés de Laravel et de PHP, le framework que j'utilise le plus.\nGrafikart (YouTube) : ses tutoriels en français m'aident à découvrir de nouvelles techniques en PHP, Symfony et JavaScript.\nDev.to : je lis des articles de développeurs sur les bonnes pratiques et les outils du moment."
+    "veille": "Je me tiens informée de l'actualité du développement grâce à plusieurs sources :\n• LinkedIn : je suis des développeurs, des entreprises tech et des communautés pour suivre les nouvelles versions des outils et les retours d'expérience.\n• Laravel News : je suis les nouveautés de Laravel et de PHP, le framework que j'utilise le plus.\n• Grafikart : ses tutoriels en français m'aident à découvrir de nouvelles techniques en PHP, Symfony et JavaScript.\n• Dev.to : je lis des articles de développeurs sur les bonnes pratiques et les outils du moment."
   },
   "services": [
     {
@@ -107,7 +107,7 @@
       "technologies": "React, JavaScript, API REST"
     },
     {
-      "periode": "Avril– juin 2024",
+      "periode": "Avril – juin 2024",
       "poste": "Stage de développeuse web",
       "entreprise": "Fun High Tech, Abomey-Calavi",
       "missions": [
@@ -241,7 +241,7 @@
       "cadre": "Projet universitaire, licence (ENEAM)",
       "dates": "Juin – juillet 2024, mise en ligne en 2026",
       "equipe": "2 personnes",
-      "role": "Développer le Front-End. En 2026, j’ai repris le projet pour sécuriser les paiements, cloisonner les données des gérants et le mettre en ligne.",
+      "role": "J'ai développé le front-end. En 2026, j’ai repris le projet pour sécuriser les paiements, cloisonner les données des gérants et le mettre en ligne.",
       "fonctionnalites": "Trois espaces (administrateur, gérant de salle et utilisateur), carte des salles, abonnements, vente d'équipements et e-mails de confirmation.",
       "defi": "Un paiement était validé à partir d'une information envoyée par le navigateur, donc falsifiable. Le serveur vérifie maintenant chaque transaction directement auprès de FedaPay, y compris le montant.",
       "technologies": "Laravel 11, Blade, Bootstrap, FedaPay, Google Maps, Docker",
@@ -334,11 +334,11 @@
     "confidentialite": "Vos informations servent uniquement à vous répondre. Elles ne sont ni conservées sur ce site ni transmises à des tiers.",
     "liens": [
       {
-        "libelle": "LinkeIn",
+        "libelle": "LinkedIn",
         "url": "https://www.linkedin.com/in/marcella-fifame-peace-gr%C3%A2ce-chanhoun-41750a35a"
       },
       {
-        "libelle": "Github",
+        "libelle": "GitHub",
         "url": "https://github.com/peace042005"
       }
     ],
