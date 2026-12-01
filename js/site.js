@@ -205,11 +205,34 @@
     });
   }
 
+  // Coordonnées de la section Contact : une ligne par moyen de contact avec une petite icône,
+  // puis les réseaux (GitHub, LinkedIn…) en boutons carrés.
+  var PICTOS = {
+    mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm-1 1 9 7 9-7"/></svg>',
+    telephone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg>',
+    lieu: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>',
+    lien: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'
+  };
+
+  function ligneContact(picto, texte, adresse) {
+    var contenu = '<span class="picto">' + picto + '</span><span>' + e(texte) + '</span>';
+    return '<li>' + (adresse ? '<a href="' + adresse + '">' + contenu + '</a>' : '<span class="ligne">' + contenu + '</span>') + '</li>';
+  }
+
   function coordonnees(c) {
-    return si(c.email, '<a class="mail" href="mailto:' + e(c.email) + '">' + e(c.email) + '</a>') +
-      '<div class="autres">' + chaque(c.liens, function (l) {
-        return '<a href="' + lien(l.url) + '" target="_blank" rel="noopener">' + e(l.libelle) + '</a>';
-      }) + '</div>';
+    var tel = String(c.telephone || '').trim();
+    var lignes =
+      si(c.email, ligneContact(PICTOS.mail, c.email, 'mailto:' + e(c.email))) +
+      si(tel, ligneContact(PICTOS.telephone, tel, 'tel:' + e(tel.replace(/[^\d+]/g, '').replace(/^0/, '+33')))) +
+      si(c.ville, ligneContact(PICTOS.lieu, c.ville));
+    var boutons = chaque(c.liens, function (l) {
+      if (!rempli(l.url)) return '';
+      var cle = /github\.com/i.test(l.url) ? 'github' : /linkedin\.com/i.test(l.url) ? 'linkedin' : null;
+      var titre = cle ? ICONES[cle].titre : (l.libelle || 'Lien');
+      return '<a class="reseau' + (cle ? ' ' + cle : '') + '" href="' + lien(l.url) + '" target="_blank" rel="noopener" aria-label="' +
+        e(titre) + '" title="' + e(titre) + '">' + (cle ? ICONES[cle].svg : PICTOS.lien) + '</a>';
+    });
+    return si(lignes, '<ul class="coordonnees">' + lignes + '</ul>') + si(boutons, '<div class="contact-reseaux">' + boutons + '</div>');
   }
 
   /* ---------- Affichage complet ---------- */
@@ -317,6 +340,10 @@
 
     if (!formulaire.elements.access_key.value) return echec(); // clé pas encore saisie
 
+    // L'objet saisi par le visiteur devient l'objet de l'e-mail reçu.
+    var objet = formulaire.elements.objet ? formulaire.elements.objet.value.trim() : '';
+    formulaire.elements.subject.value = 'Portfolio : ' + (objet || 'nouveau message');
+
     bouton.disabled = true;
     bouton.textContent = 'Envoi…';
     retour.className = 'retour';
@@ -333,7 +360,7 @@
       retour.textContent = 'Merci, votre message a bien été envoyé. Je vous réponds rapidement.';
     }).catch(echec).then(function () {
       bouton.disabled = false;
-      bouton.textContent = 'Envoyer le message';
+      bouton.textContent = 'Envoyer';
     });
   });
 

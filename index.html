@@ -96,37 +96,50 @@
     </section>
 
     <section id="contact" class="contact">
-      <div class="bloc-sombre contact-grille">
-        <div class="contact-texte">
+      <div class="bloc-sombre contact-bloc">
+        <div class="contact-entete">
           <p class="sur-titre">Travaillons ensemble</p>
           <h2>Contact</h2>
           <p class="intro" data-zone="contact-message"></p>
-          <div data-zone="coordonnees"></div>
         </div>
-        <form method="POST" action="https://api.web3forms.com/submit" data-zone="formulaire">
-          <input type="hidden" name="access_key" value="">
-          <input type="hidden" name="subject" value="Nouveau message depuis le portfolio">
-          <input type="hidden" name="from_name" value="Portfolio">
-          <input type="checkbox" name="botcheck" class="cache" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="deux-colonnes">
-            <div>
-              <label for="nom">Nom</label>
-              <input id="nom" name="nom" type="text" autocomplete="name" required>
+        <div class="contact-grille">
+          <form method="POST" action="https://api.web3forms.com/submit" data-zone="formulaire">
+            <input type="hidden" name="access_key" value="">
+            <input type="hidden" name="subject" value="Nouveau message depuis le portfolio">
+            <input type="hidden" name="from_name" value="Portfolio">
+            <input type="checkbox" name="botcheck" class="cache" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="deux-colonnes">
+              <div>
+                <label for="nom">Nom <span class="requis" aria-hidden="true">*</span></label>
+                <input id="nom" name="nom" type="text" autocomplete="family-name" required>
+              </div>
+              <div>
+                <label for="prenom">Prénom</label>
+                <input id="prenom" name="prenom" type="text" autocomplete="given-name">
+              </div>
+              <div>
+                <label for="email">E-mail <span class="requis" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div>
+                <label for="telephone">Téléphone</label>
+                <input id="telephone" name="telephone" type="tel" autocomplete="tel">
+              </div>
             </div>
-            <div>
-              <label for="email">E-mail</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-            </div>
-          </div>
-          <label for="message">Message</label>
-          <textarea id="message" name="message" required></textarea>
-          <label class="accord">
-            <input type="checkbox" name="consentement" value="oui" required>
-            <span><strong>J'accepte la clause de confidentialité.</strong> <span data-zone="confidentialite"></span></span>
-          </label>
-          <button class="btn btn-accent" type="submit">Envoyer le message</button>
-          <p class="retour" role="status"></p>
-        </form>
+            <label for="objet">Objet <span class="requis" aria-hidden="true">*</span></label>
+            <input id="objet" name="objet" type="text" required>
+            <label for="message">Message <span class="requis" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required></textarea>
+            <p class="mention-requis">* Champ obligatoire</p>
+            <label class="accord">
+              <input type="checkbox" name="consentement" value="oui" required>
+              <span><strong>J'accepte la clause de confidentialité.</strong> <span data-zone="confidentialite"></span></span>
+            </label>
+            <button class="btn btn-accent" type="submit">Envoyer</button>
+            <p class="retour" role="status"></p>
+          </form>
+          <aside class="contact-infos" data-zone="coordonnees"></aside>
+        </div>
       </div>
     </section>
   </main>

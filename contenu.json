@@ -307,14 +307,16 @@
   "contact": {
     "message": "Merci de votre visite ! Vous proposez un stage à partir de janvier 2027, ou vous avez une question sur un projet ? Écrivez-moi, je vous réponds rapidement.",
     "email": "marcellachanhoun6@gmail.com",
+    "telephone": "07 43 76 43 93",
+    "ville": "Belfort (90) · mobile en France",
     "confidentialite": "Vos informations servent uniquement à vous répondre. Elles ne sont ni conservées sur ce site ni transmises à des tiers.",
     "liens": [
       {
-        "libelle": "LinkeIn",
+        "libelle": "LinkedIn",
         "url": "https://www.linkedin.com/in/marcella-fifame-peace-gr%C3%A2ce-chanhoun-41750a35a"
       },
       {
-        "libelle": "Github",
+        "libelle": "GitHub",
         "url": "https://github.com/peace042005"
       }
     ],

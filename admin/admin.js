@@ -107,11 +107,13 @@
       cle: 'contact', type: 'objet', champs: [
         { cle: 'message', label: 'Petit message', type: 'texteLong' },
         { cle: 'email', label: 'Adresse e-mail', type: 'email', aide: 'Affichée sur le site.' },
+        { cle: 'telephone', label: 'Téléphone', type: 'texte', aide: 'Ex. : 07 43 76 43 93. Laisser vide pour ne pas l\'afficher.' },
+        { cle: 'ville', label: 'Ville', type: 'texte', aide: 'Ex. : Belfort (90). Laisser vide pour ne pas l\'afficher.' },
         { cle: 'cleFormulaire', label: 'Clé du formulaire (Web3Forms)', type: 'texte',
           aide: 'Clé reçue par e-mail après inscription sur web3forms.com. Les messages du formulaire arrivent à l\'adresse utilisée pour l\'inscription. Cette clé peut être publique.' },
         { cle: 'confidentialite', label: 'Clause de confidentialité', type: 'texteLong' },
         { cle: 'liens', label: 'Liens', type: 'liste', titreElement: 'libelle', ajouter: 'Ajouter un lien',
-          aide: 'Les liens GitHub et LinkedIn apparaissent aussi en icônes en haut du site.', champs: [
+          aide: 'Les liens GitHub et LinkedIn sont reconnus et affichés avec leur icône (en haut du site et en boutons dans le bloc Contact).', champs: [
           { cle: 'libelle', label: 'Texte du lien', type: 'texte', aide: 'Ex. : LinkedIn' },
           { cle: 'url', label: 'Adresse', type: 'url' }
         ] }
