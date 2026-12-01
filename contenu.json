@@ -306,9 +306,18 @@
   ],
   "contact": {
     "message": "Merci de votre visite ! Vous proposez un stage à partir de janvier 2027, ou vous avez une question sur un projet ? Écrivez-moi, je vous réponds rapidement.",
-    "email": "",
+    "email": "marcellachanhoun6@gmail.com",
     "confidentialite": "Vos informations servent uniquement à vous répondre. Elles ne sont ni conservées sur ce site ni transmises à des tiers.",
-    "liens": [],
+    "liens": [
+      {
+        "libelle": "LinkeIn",
+        "url": "https://www.linkedin.com/in/marcella-fifame-peace-gr%C3%A2ce-chanhoun-41750a35a"
+      },
+      {
+        "libelle": "Github",
+        "url": "https://github.com/peace042005"
+      }
+    ],
     "cleFormulaire": "f0ce29cc-af45-401e-b8be-bbd382abdfc4"
   },
   "piedDePage": ""
